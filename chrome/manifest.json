@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Quick Copy",
+  "description": "Adds a small control and keyboard shortcut to copy the current Jira issue key.",
+  "version": "0.1.0",
+  "permissions": [
+    "clipboardWrite"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.atlassian.net/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
